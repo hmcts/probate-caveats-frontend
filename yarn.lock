@@ -1833,8 +1833,8 @@ __metadata:
   linkType: hard
 
 "@puppeteer/browsers@npm:^3.0.0":
-  version: 3.3.0
-  resolution: "@puppeteer/browsers@npm:3.3.0"
+  version: 3.3.1
+  resolution: "@puppeteer/browsers@npm:3.3.1"
   dependencies:
     modern-tar: "npm:^0.8.6"
     yargs: "npm:^18.0.0"
@@ -1848,7 +1848,7 @@ __metadata:
       optional: true
   bin:
     browsers: lib/main-cli.js
-  checksum: 10c0/57777ab902568b55f2f823eaa882ee9b635ed96af5c3b2840b2b2c5ba0c8950b443bf8aa78a2005e4acb475d076d7b0d68f43afb33f7ab0ec2944253a29458f9
+  checksum: 10c0/f7f850f0f36d6c490967e10632ffbbea7a239069afbade7d223b1cdccb88fc3b33ad50e0e74defd12ac25576152322c8e0a043f2a76bdae5bb61ffbc692882c8
   languageName: node
   linkType: hard
 
