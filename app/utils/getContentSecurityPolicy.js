@@ -50,7 +50,6 @@ const getContentSecurityPolicy = () => (
             ],
             styleSrc: [
                 '\'self\'',
-                '\'unsafe-inline\'',
                 'tagmanager.google.com',
                 'fonts.googleapis.com'
             ],
