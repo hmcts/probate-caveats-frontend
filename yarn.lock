@@ -803,16 +803,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@es-joy/jsdoccomment@npm:^1.1.0, @es-joy/jsdoccomment@npm:~1.2.3":
-  version: 1.2.3
-  resolution: "@es-joy/jsdoccomment@npm:1.2.3"
+"@es-joy/jsdoccomment@npm:^1.1.0, @es-joy/jsdoccomment@npm:~1.2.5":
+  version: 1.2.6
+  resolution: "@es-joy/jsdoccomment@npm:1.2.6"
   dependencies:
     "@types/estree": "npm:^1.0.11"
     "@typescript-eslint/types": "npm:^8.74.0"
     comment-parser: "npm:1.4.11"
     esquery: "npm:^1.7.0"
-    jsdoc-type-pratt-parser: "npm:~9.5.0"
-  checksum: 10c0/3d6e36ad02bfc34d6f9dd550b47d8498f1a032bb4ba2287de66f5f63a9e9f807b13b0a8b22ffd2b65376219997fa028e5461a7ff13b410458f25f2dbc2e8a737
+    jsdoc-type-pratt-parser: "npm:~9.5.1"
+  checksum: 10c0/36c73c4013bdf5b6e785ff7c5a01a4bf2febe18e6cc7af6808cbeaab66ce49c20e32b25162d82f2674a8b687aec8b1652df9e5a57434665d9856686717c22d82
   languageName: node
   linkType: hard
 
@@ -1286,38 +1286,38 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@launchdarkly/eventsource@npm:0.2.5":
-  version: 0.2.5
-  resolution: "@launchdarkly/eventsource@npm:0.2.5"
-  checksum: 10c0/13546a728c3c3f4a21f0de763ea115613cdff10509a511295e26ab91d8fc0c3300d6cf23bfda8eb06f438bbdcf18af4e33c9b9550e5e0d963b7442fcb8f5a131
+"@launchdarkly/eventsource@npm:0.2.6":
+  version: 0.2.6
+  resolution: "@launchdarkly/eventsource@npm:0.2.6"
+  checksum: 10c0/caac547abe4dcf8ce0d97687bdfad87b3fd3209e0163c152ed8cde019af8235d3095f243897fd87033594ad44634731755cad760943b6eea81400fc2ee5a2e6e
   languageName: node
   linkType: hard
 
-"@launchdarkly/js-sdk-common@npm:2.32.3":
-  version: 2.32.3
-  resolution: "@launchdarkly/js-sdk-common@npm:2.32.3"
-  checksum: 10c0/c4b4b95721ee8f84ba525048a6ba073d9fa5ad222e9068d0e40a18a037824b080b7fdd630b9dff97ebf0b299d079cee3218c6e3b343b2d46bd29bd69d4b5e4d3
+"@launchdarkly/js-sdk-common@npm:2.32.4":
+  version: 2.32.4
+  resolution: "@launchdarkly/js-sdk-common@npm:2.32.4"
+  checksum: 10c0/d8f7ee32904b93ddb0cf49f5da5a8ed30018a7275db393f7b1cfdfded68c90f4e322887de158c93e82474d3c2ac97bcdb3881507076a5374746a4f9cf936bf1a
   languageName: node
   linkType: hard
 
-"@launchdarkly/js-server-sdk-common@npm:2.26.8":
-  version: 2.26.8
-  resolution: "@launchdarkly/js-server-sdk-common@npm:2.26.8"
+"@launchdarkly/js-server-sdk-common@npm:2.27.0":
+  version: 2.27.0
+  resolution: "@launchdarkly/js-server-sdk-common@npm:2.27.0"
   dependencies:
-    "@launchdarkly/js-sdk-common": "npm:2.32.3"
+    "@launchdarkly/js-sdk-common": "npm:2.32.4"
     semver: "npm:7.5.4"
-  checksum: 10c0/02d7b2fe831538ea7204db81174110128bb453be3f03808b32f46d29251172f3fc97b4ed42d43e760fe039d28ef89c7d5bfe7945c2fdfc106d9e4cc7fc1b4451
+  checksum: 10c0/da894b6d81e204063b531cc876615e164ce23351336cca784d5cc3b48642b43be9683fed6b0d6f4a4d428cfb85459b9d7d120f175dc8ffc33e2639b866a271e8
   languageName: node
   linkType: hard
 
-"@launchdarkly/node-server-sdk@npm:^9.17.1":
-  version: 9.17.1
-  resolution: "@launchdarkly/node-server-sdk@npm:9.17.1"
+"@launchdarkly/node-server-sdk@npm:^9.17.2":
+  version: 9.17.2
+  resolution: "@launchdarkly/node-server-sdk@npm:9.17.2"
   dependencies:
-    "@launchdarkly/eventsource": "npm:0.2.5"
-    "@launchdarkly/js-server-sdk-common": "npm:2.26.8"
+    "@launchdarkly/eventsource": "npm:0.2.6"
+    "@launchdarkly/js-server-sdk-common": "npm:2.27.0"
     https-proxy-agent: "npm:^7.0.6"
-  checksum: 10c0/272b7da26083bbce3fb060d2e26eab154ac6edcbf4565cc3023ba4f99baacf4b4efa7d766aef659aae2777bd1a42964f86f5fe64b7437f0ec4a8e506b6def46a
+  checksum: 10c0/7ef38409341877178a32d63fc7dac555a24ec7b535d6e84e511c78b9ea4c55770f3a5641343aaf54b047b351903ca38e13aa491e06674565422b1aac35388b26
   languageName: node
   linkType: hard
 
@@ -1812,14 +1812,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@playwright/test@npm:^1.65.1":
-  version: 1.65.1
-  resolution: "@playwright/test@npm:1.65.1"
+"@playwright/test@npm:^1.65.2":
+  version: 1.65.2
+  resolution: "@playwright/test@npm:1.65.2"
   dependencies:
-    playwright: "npm:1.65.1"
+    playwright: "npm:1.65.2"
   bin:
     playwright: cli.js
-  checksum: 10c0/f3c0c6ce1d426c84c2ee370e7b7a81fcd4a7a8eaa9d51a880ec853e98ce437482772a09c58c7fbb4444002b127068f076458bec99cecca60c3b51e9ba93e2cc6
+  checksum: 10c0/2f81480327d251b20bc25c5cf2893cc7811f8247fbfde1c72ab5c4ae8ac18a206131c125563ca84dbd6eb363f11ea6cf0e199740d62b776ceee66f2c93c01676
   languageName: node
   linkType: hard
 
@@ -5420,12 +5420,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-jsdoc@npm:^65.6.2":
-  version: 65.6.2
-  resolution: "eslint-plugin-jsdoc@npm:65.6.2"
+"eslint-plugin-jsdoc@npm:^65.7.2":
+  version: 65.7.2
+  resolution: "eslint-plugin-jsdoc@npm:65.7.2"
   dependencies:
     "@es-joy/escodegen": "npm:^5.0.1"
-    "@es-joy/jsdoccomment": "npm:~1.2.3"
+    "@es-joy/jsdoccomment": "npm:~1.2.5"
     "@es-joy/resolve.exports": "npm:1.2.0"
     "@typescript-eslint/utils": "npm:^8.74.0"
     are-docs-informative: "npm:^0.1.1"
@@ -5446,7 +5446,7 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/b257785f2cb555eb6741f500a5fd4fc8f2e473c20ace05d888fe601b64139db471e8b22e1cd93c03cc815422bd2b2b9d2f419019d16ac412e4f8120b1661d0f8
+  checksum: 10c0/ed7448b8775b43c861fa9f023b383b2d2a440c8c80c830f07e65bb382888a7f84bb5f005d887864ad16bc909018e55edfe51e56d8e67c59fb0f1ae944cc954f1
   languageName: node
   linkType: hard
 
@@ -5907,7 +5907,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fast-uri@npm:^3.0.1":
+"fast-uri@npm:^3.0.1, uri-js@npm:fast-uri@3.1.9":
   version: 3.1.9
   resolution: "fast-uri@npm:3.1.9"
   checksum: 10c0/052757540d8c0bbc16bb124a45b8f5cb5d0932f9b89f019221ee41cdb3cafc1db44b2e809d6b888b87922af3e5560a863124454e9d9193e1fc955887357b5add
@@ -7194,16 +7194,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ioredis@npm:^6.1.0":
-  version: 6.1.0
-  resolution: "ioredis@npm:6.1.0"
+"ioredis@npm:^6.1.1":
+  version: 6.1.1
+  resolution: "ioredis@npm:6.1.1"
   dependencies:
     "@ioredis/commands": "npm:2.4.0"
     debug: "npm:4.4.3"
     denque: "npm:2.1.0"
     redis-errors: "npm:1.2.0"
     standard-as-callback: "npm:2.1.0"
-  checksum: 10c0/ef4816f25468068c33ece200ef02070565535997c55c4a5cab0a822abb47ba3cbe45581be05ee04d5339cf8067befe8803523562cc2e91819070f6029048abbe
+  checksum: 10c0/994de9b9d88db5b790696b3955892fe8811bbede282835476b1dbeca96a73490597bdf8ee2f978ec7706410ebc425dd280a81ccffb754e5c588daf54a98e8674
   languageName: node
   linkType: hard
 
@@ -8029,12 +8029,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jsdoc-type-pratt-parser@npm:~9.5.0":
-  version: 9.5.0
-  resolution: "jsdoc-type-pratt-parser@npm:9.5.0"
+"jsdoc-type-pratt-parser@npm:~9.5.1":
+  version: 9.5.1
+  resolution: "jsdoc-type-pratt-parser@npm:9.5.1"
   dependencies:
     "@types/estree": "npm:^1.0.9"
-  checksum: 10c0/75fe54ac8ff5ac4e953b6d6f9410decdc5fa34ad57d1dde646cafe837fd9d453f6eaa2bcd99f64ccb377ce13168cfb036c807580281f603b2fbc4b491fac0e2d
+  checksum: 10c0/72e1add2ee5fd91b171334baac7b12133aa7d2ab18ac6d8152f59df8733833c108ae5209e7731b33db58b2436aa18222059fcefd4c244898696fb8a2b97fe240
   languageName: node
   linkType: hard
 
@@ -10279,23 +10279,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"playwright-core@npm:1.65.1":
-  version: 1.65.1
-  resolution: "playwright-core@npm:1.65.1"
+"playwright-core@npm:1.65.2":
+  version: 1.65.2
+  resolution: "playwright-core@npm:1.65.2"
   bin:
     playwright-core: cli.js
-  checksum: 10c0/4406d4f8eff668a93aaada8382d25fcce8da5f679e9f31311888178d631ed0270eb40c0288129e41e15709c957a31932cac9753fdb332547a19bc3541d317e44
+  checksum: 10c0/046623f10fcc617d85c363e0d5279bac2dba6929fe168c9ef468ca9a19acded9bb9dcb3281750820446ca2c247d89bcb224e2e6fc522187079d177e0ecf94fef
   languageName: node
   linkType: hard
 
-"playwright@npm:1.65.1":
-  version: 1.65.1
-  resolution: "playwright@npm:1.65.1"
+"playwright@npm:1.65.2":
+  version: 1.65.2
+  resolution: "playwright@npm:1.65.2"
   dependencies:
-    playwright-core: "npm:1.65.1"
+    playwright-core: "npm:1.65.2"
   bin:
     playwright: cli.js
-  checksum: 10c0/30ce029c9fb2a6e88cf81b150b978fd60edb59b8af5a6460f5576f0fe6e2bb739454109f0ce4904eac63cb2cf10390518d7d71d335fd695b5897734a5af7250d
+  checksum: 10c0/ba310775eafdc811a7c9c86c30eb058b3b062d6748618ebcef195d84ceb74dd7e4816f7162b7b61a06467d185f8d3ee144895fc9f28e30104c671d0b996954f4
   languageName: node
   linkType: hard
 
@@ -10355,15 +10355,15 @@ __metadata:
     "@hmcts/nodejs-healthcheck": "npm:^1.8.6"
     "@hmcts/nodejs-logging": "npm:^4.0.4"
     "@hmcts/properties-volume": "npm:^1.4.1"
-    "@launchdarkly/node-server-sdk": "npm:^9.17.1"
+    "@launchdarkly/node-server-sdk": "npm:^9.17.2"
     "@pact-foundation/pact": "npm:^15.0.1"
     "@pact-foundation/pact-node": "npm:^10.18.0"
-    "@playwright/test": "npm:^1.65.1"
+    "@playwright/test": "npm:^1.65.2"
     "@stylistic/eslint-plugin": "npm:^5.10.0"
     "@types/node": "npm:^24.19.4"
     ajv: "npm:^6.15.0"
     applicationinsights: "npm:^2.9.8"
-    axios: "npm:^1.21.1"
+    axios: "npm:^1.22.0"
     body-parser: "npm:^2.4.0"
     chai: "npm:^6.3.0"
     chai-as-promised: "npm:^7.1.2"
@@ -10379,7 +10379,7 @@ __metadata:
     debug: "npm:^4.4.3"
     email-validator: "npm:^2.0.4"
     eslint: "npm:^10.16.0"
-    eslint-plugin-jsdoc: "npm:^65.6.2"
+    eslint-plugin-jsdoc: "npm:^65.7.2"
     eslint-plugin-mocha: "npm:^12.0.2"
     eslint-plugin-n: "npm:^17.24.0"
     express: "npm:^4.22.3"
@@ -10394,7 +10394,7 @@ __metadata:
     https-proxy-agent: "npm:^9.1.0"
     i18next: "npm:^26.7.2"
     if-env: "npm:^1.0.4"
-    ioredis: "npm:^6.1.0"
+    ioredis: "npm:^6.1.1"
     js-yaml: "npm:^5.5.0"
     lodash: "npm:^4.18.1"
     mocha: "npm:^11.8.0"
@@ -10424,7 +10424,7 @@ __metadata:
     sinon-chai: "npm:^3.7.0"
     sonar-scanner: "npm:^3.1.0"
     sonarqube-scanner: "npm:^4.4.0"
-    superagent: "npm:^10.3.0"
+    superagent: "npm:^10.4.2"
     supertest: "npm:^7.0.0"
     uuid: "npm:^11.1.1"
     validator: "npm:^13.15.35"
@@ -10630,13 +10630,6 @@ __metadata:
     end-of-stream: "npm:^1.1.0"
     once: "npm:^1.3.1"
   checksum: 10c0/2780e66b5471c19e3e3e1063b84f3f6a3a08367f24c5ed552f98cd5901e6ada27c7ad6495d4244f553fd03b01884a4561933064f053f47c8994d84fd352768ea
-  languageName: node
-  linkType: hard
-
-"punycode@npm:^2.1.0":
-  version: 2.3.1
-  resolution: "punycode@npm:2.3.1"
-  checksum: 10c0/14f76a8206bc3464f794fb2e3d3cc665ae416c01893ad7a02b23766eb07159144ee612ad67af5e84fa4479ccfe67678c4feb126b0485651b302babf66f04f9e9
   languageName: node
   linkType: hard
 
@@ -12196,7 +12189,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"superagent@npm:^10.2.2, superagent@npm:^10.3.0":
+"superagent@npm:^10.2.2, superagent@npm:^10.3.0, superagent@npm:^10.4.2":
   version: 10.4.2
   resolution: "superagent@npm:10.4.2"
   dependencies:
@@ -12925,15 +12918,6 @@ __metadata:
   bin:
     update-browserslist-db: cli.js
   checksum: 10c0/837b4ea8c4934228c5c2a922ea747a54b0ec9d1c408d2fbc9220a9b98327c04109776e6ea1206fa056ea61ed8534863af472d9f2cfce569d35f04e98c95db739
-  languageName: node
-  linkType: hard
-
-"uri-js@npm:^4.2.2":
-  version: 4.4.1
-  resolution: "uri-js@npm:4.4.1"
-  dependencies:
-    punycode: "npm:^2.1.0"
-  checksum: 10c0/4ef57b45aa820d7ac6496e9208559986c665e49447cb072744c13b66925a362d96dd5a46c4530a6b8e203e5db5fe849369444440cb22ecfc26c679359e5dfa3c
   languageName: node
   linkType: hard
 
