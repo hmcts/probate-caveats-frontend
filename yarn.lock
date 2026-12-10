@@ -218,10 +218,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@azure/msal-common@npm:16.17.0":
-  version: 16.17.0
-  resolution: "@azure/msal-common@npm:16.17.0"
-  checksum: 10c0/eaf74778f71b016e3387b15701069de2844d21e302e8fecc9f0b2a8994b4b0bdd6bfc080636d8518ed246bce494487fe59165298abaf811330f16f5ca7ad05d1
+"@azure/msal-common@npm:16.18.0":
+  version: 16.18.0
+  resolution: "@azure/msal-common@npm:16.18.0"
+  checksum: 10c0/fecd7e332b5c1368b799d788901682befd0304a301bf0cb73e8f087b2385057aef07751e8406de1728c94b5892af877326d77a51f49b67bb21f1550a100202b3
   languageName: node
   linkType: hard
 
@@ -233,12 +233,12 @@ __metadata:
   linkType: hard
 
 "@azure/msal-node@npm:^7.1.0":
-  version: 7.2.3
-  resolution: "@azure/msal-node@npm:7.2.3"
+  version: 7.2.4
+  resolution: "@azure/msal-node@npm:7.2.4"
   dependencies:
-    "@azure/msal-common": "npm:16.17.0"
+    "@azure/msal-common": "npm:16.18.0"
     jsonwebtoken: "npm:^9.0.0"
-  checksum: 10c0/084cbd796c95d5b21860550833f3c8ca3fc7f872439c3f5a29271ad2486e7d7b5838696512d87410224b3c1d24298d9a893f96f753c0fbf555d0aef7a2d734f4
+  checksum: 10c0/3fab097b54a919eec804d895bd7454fb9d5edbbe9d5c762d71bcac7f39714ab987207d0a7e5d414516233c9b1d75ade3c54501f88f8094272c00b1a39c486df7
   languageName: node
   linkType: hard
 
