@@ -420,18 +420,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/parser@npm:^8.1.5":
-  version: 8.1.6
-  resolution: "@babel/parser@npm:8.1.6"
-  dependencies:
-    "@babel/types": "npm:^8.1.6"
-  bin:
-    parser: bin/babel-parser.js
-  checksum: 10c0/1411d04743361df077c5dbc4a93ee70ac3760b85a8ff51aa7798947083a8cac8b3954fa7bf1186d120f02be141d99e203ecf007d249c59bdc044ccf235ec0961
-  languageName: node
-  linkType: hard
-
-"@babel/parser@npm:^8.1.7":
+"@babel/parser@npm:^8.1.5, @babel/parser@npm:^8.1.7":
   version: 8.1.7
   resolution: "@babel/parser@npm:8.1.7"
   dependencies:
@@ -814,16 +803,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@es-joy/jsdoccomment@npm:^1.1.0, @es-joy/jsdoccomment@npm:~1.2.7":
-  version: 1.2.7
-  resolution: "@es-joy/jsdoccomment@npm:1.2.7"
+"@es-joy/jsdoccomment@npm:^1.1.0, @es-joy/jsdoccomment@npm:~1.2.9":
+  version: 1.2.9
+  resolution: "@es-joy/jsdoccomment@npm:1.2.9"
   dependencies:
     "@types/estree": "npm:^1.0.11"
     "@typescript-eslint/types": "npm:^8.74.0"
     comment-parser: "npm:1.4.11"
     esquery: "npm:^1.7.0"
     jsdoc-type-pratt-parser: "npm:~9.5.1"
-  checksum: 10c0/f3c456d75d48e9ebb87bd9a269eb844a749230b3399b39f17836944d56cf805b23ab7b6e45f0fde0f7b4aeb6fa6e18903fb4cf48e0d8e7d5fa641451403a0555
+  checksum: 10c0/da6b00722de64e0ba233db4532fb631bfd1ff14338c44b6c6bdfda590ab0025ea8e5ea07bc0629d62bae1c20bd7bb71b862d83aba8d32da52813aaadee57df3c
   languageName: node
   linkType: hard
 
@@ -1823,7 +1812,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@playwright/test@npm:^1.65.2":
+"@playwright/test@npm:^1.66.0":
   version: 1.66.0
   resolution: "@playwright/test@npm:1.66.0"
   dependencies:
@@ -2290,7 +2279,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:^24.19.4":
+"@types/node@npm:^24.19.5":
   version: 24.19.5
   resolution: "@types/node@npm:24.19.5"
   dependencies:
@@ -5425,12 +5414,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-jsdoc@npm:^65.7.5":
-  version: 65.7.5
-  resolution: "eslint-plugin-jsdoc@npm:65.7.5"
+"eslint-plugin-jsdoc@npm:^65.8.2":
+  version: 65.8.2
+  resolution: "eslint-plugin-jsdoc@npm:65.8.2"
   dependencies:
     "@es-joy/escodegen": "npm:^5.0.1"
-    "@es-joy/jsdoccomment": "npm:~1.2.7"
+    "@es-joy/jsdoccomment": "npm:~1.2.9"
     "@es-joy/resolve.exports": "npm:1.2.0"
     "@typescript-eslint/utils": "npm:^8.74.0"
     are-docs-informative: "npm:^0.1.1"
@@ -5451,7 +5440,7 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 10c0/d485acf830cee3dfb75baafb4629cb06ddfb8d296b36d8c47263d93e38e36f7a64c006d1667fab5fbccd412b9c2e1b0e2278d47b28ce91cf4c2ef388b7d787be
+  checksum: 10c0/218c3f948c42f621dbe27964b2838afcdd145cac21ad9c6e5e6a65bb2eb24f413021fc27d339c30b5b0ec90a0a4c9a67d18247b59097cc4b6a73d4631ae64ea3
   languageName: node
   linkType: hard
 
@@ -5531,7 +5520,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint@npm:^10.16.0":
+"eslint@npm:^10.17.0":
   version: 10.17.0
   resolution: "eslint@npm:10.17.0"
   dependencies:
@@ -7197,7 +7186,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ioredis@npm:^6.1.1":
+"ioredis@npm:^6.2.0":
   version: 6.2.0
   resolution: "ioredis@npm:6.2.0"
   dependencies:
@@ -9123,14 +9112,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"modern-tar@npm:^0.8.5":
-  version: 0.8.6
-  resolution: "modern-tar@npm:0.8.6"
-  checksum: 10c0/d04756042d2aaca9795a97cdb74ac38974fc501a23f6fc54ec0027083fc60a8a5e5b7c7ce89d99b81f9e7f59cb2cbdc73c2fb861acc82f8bec1ca6c86717b48b
-  languageName: node
-  linkType: hard
-
-"modern-tar@npm:^0.8.7":
+"modern-tar@npm:^0.8.5, modern-tar@npm:^0.8.7":
   version: 0.8.7
   resolution: "modern-tar@npm:0.8.7"
   checksum: 10c0/9650417cebf05c9b570a1e493f50ed0de38dd08b14feb8e671527fc8e2957318416db163bb21fe11837316f7f15655df62feb16bb2dc29b292409ae3bc93d8c1
@@ -10375,9 +10357,9 @@ __metadata:
     "@launchdarkly/node-server-sdk": "npm:^9.17.3"
     "@pact-foundation/pact": "npm:^15.0.1"
     "@pact-foundation/pact-node": "npm:^10.18.0"
-    "@playwright/test": "npm:^1.65.2"
+    "@playwright/test": "npm:^1.66.0"
     "@stylistic/eslint-plugin": "npm:^6.0.0"
-    "@types/node": "npm:^24.19.4"
+    "@types/node": "npm:^24.19.5"
     ajv: "npm:^6.15.0"
     applicationinsights: "npm:^2.9.8"
     axios: "npm:^1.22.0"
@@ -10395,8 +10377,8 @@ __metadata:
     dateformat: "npm:^3.0.3"
     debug: "npm:^4.4.3"
     email-validator: "npm:^2.0.4"
-    eslint: "npm:^10.16.0"
-    eslint-plugin-jsdoc: "npm:^65.7.5"
+    eslint: "npm:^10.17.0"
+    eslint-plugin-jsdoc: "npm:^65.8.2"
     eslint-plugin-mocha: "npm:^12.0.2"
     eslint-plugin-n: "npm:^17.24.0"
     express: "npm:^4.22.3"
@@ -10411,8 +10393,8 @@ __metadata:
     https-proxy-agent: "npm:^9.1.0"
     i18next: "npm:^26.7.2"
     if-env: "npm:^1.0.4"
-    ioredis: "npm:^6.1.1"
-    js-yaml: "npm:^5.5.1"
+    ioredis: "npm:^6.2.0"
+    js-yaml: "npm:^5.6.0"
     lodash: "npm:^4.18.1"
     mocha: "npm:^11.8.0"
     mocha-junit-reporter: "npm:^2.2.1"
