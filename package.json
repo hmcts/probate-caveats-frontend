@@ -103,7 +103,7 @@
     "@pact-foundation/pact": "^15.0.1",
     "@pact-foundation/pact-node": "^10.18.0",
     "@playwright/test": "^1.65.2",
-    "@stylistic/eslint-plugin": "^5.10.0",
+    "@stylistic/eslint-plugin": "^6.0.0",
     "@types/node": "^24.19.4",
     "axios": "^1.22.0",
     "chai": "^6.3.0",
