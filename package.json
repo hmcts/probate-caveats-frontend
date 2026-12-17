@@ -108,7 +108,7 @@
     "axios": "^1.22.0",
     "chai": "^6.3.0",
     "chai-as-promised": "^7.1.2",
-    "chai-http": "^4.4.0",
+    "chai-http": "^5.0.0",
     "codeceptjs": "^3.7.9",
     "config": "^4.4.2",
     "eslint": "^10.17.0",
