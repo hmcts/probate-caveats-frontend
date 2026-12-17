@@ -60,7 +60,7 @@
     "@hmcts/nodejs-logging": "^4.0.4",
     "@hmcts/properties-volume": "^1.4.1",
     "@launchdarkly/node-server-sdk": "^9.17.3",
-    "ajv": "^6.15.0",
+    "ajv": "^8.0.0",
     "applicationinsights": "^2.9.8",
     "body-parser": "^2.4.0",
     "cheerio": "^1.2.0",

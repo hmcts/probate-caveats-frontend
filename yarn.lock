@@ -2806,7 +2806,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ajv@npm:^6.14.0, ajv@npm:^6.15.0":
+"ajv@npm:^6.14.0":
   version: 6.15.0
   resolution: "ajv@npm:6.15.0"
   dependencies:
@@ -2818,7 +2818,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ajv@npm:^8.6.3":
+"ajv@npm:^8.0.0, ajv@npm:^8.6.3":
   version: 8.20.0
   resolution: "ajv@npm:8.20.0"
   dependencies:
@@ -10411,7 +10411,7 @@ __metadata:
     "@playwright/test": "npm:^1.66.0"
     "@stylistic/eslint-plugin": "npm:^6.0.0"
     "@types/node": "npm:^24.19.5"
-    ajv: "npm:^6.15.0"
+    ajv: "npm:^8.0.0"
     applicationinsights: "npm:^2.9.8"
     axios: "npm:^1.22.0"
     body-parser: "npm:^2.4.0"
