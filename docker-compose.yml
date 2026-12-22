@@ -60,7 +60,7 @@ services:
       DATA_STORE_DB_PASSWORD: "${DB_PASSWORD}"
       DATA_STORE_DB_USE_SSL: "false"
       DATA_STORE_IDAM_KEY: AAAAAAAAAAAAAAAA
-      DATA_STORE_TOKEN_SECRET: iuasbcuasdcbasdgcasdgcuysachjsacyasdgjcgasdj
+      DATA_STORE_TOKEN_SECRET: ${DATA_STORE_TOKEN_SECRET:-}
       DATA_STORE_S2S_AUTHORISED_SERVICES: ccd_gw,fpl_case_service,ccd_data,ccd_ps,probate_backend,payment-api
       CCD_DM_DOMAIN: http://dm-store:8080
       DEFINITION_STORE_HOST: http://ccd-definition-store-api:4451
@@ -135,7 +135,7 @@ services:
     environment:
       JAVA_TOOL_OPTIONS: -Xms128m -Xmx256m
       SERVER_PORT: 8080
-      JWT_KEY: wThK0f0/lh3FlxFcL4xUWDMI5C1J9KyQBgXV4wseh1e5J1uYJIjvTvArHxQDrYoHJ23xFxjHkOnvNbR5dXRoxA==
+      JWT_KEY: ${JWT_KEY:-dummy-key}
       MICROSERVICEKEYS_CCD_DATA: AAAAAAAAAAAAAAAA
       MICROSERVICEKEYS_CCD_GW: AAAAAAAAAAAAAAAA
       MICROSERVICEKEYS_CCD_DEFINITION: AAAAAAAAAAAAAAAA
@@ -448,7 +448,7 @@ services:
       - 8025:8025
 
   ccd-elasticsearch:
-    image: docker.elastic.co/elasticsearch/elasticsearch:9.5.6
+    image: docker.elastic.co/elasticsearch/elasticsearch:9.6.0
     environment:
       - JAVA_TOOL_OPTIONS=-Xms128m -Xmx400m
       - ES_JAVA_OPTS= -Xms128m -Xmx400m
@@ -497,9 +497,9 @@ services:
       - BAR_PAYMENTS_EMAIL_SUBJECT=Docker Env Bar Payments Reconciliation Report
       - FEATURE_PAYMENTS_SEARCH=true
       - FEES_REGISTER_URL=https://fees-api:8080
-      - GOV_PAY_AUTH_KEY_CMC=la0ohpqa9er1bub2hddieeesc6sabbbqn4smkkve7s9ailn3n9d3hbnhc3
-      - GOV_PAY_AUTH_KEY_DIVORCE_FRONTEND=la0ohpqa9er1bub2hddieeesc6sabbbqn4smkkve7s9ailn3n9d3hbnhc3
-      - GOV_PAY_AUTH_KEY_PROBATE_FRONTEND=la0ohpqa9er1bub2hddieeesc6sabbbqn4smkkve7s9ailn3n9d3hbnhc3
+      - GOV_PAY_AUTH_KEY_CMC=${GOV_PAY_AUTH_KEY_CMC:-dummy-key}
+      - GOV_PAY_AUTH_KEY_DIVORCE_FRONTEND=${GOV_PAY_AUTH_KEY_DIVORCE_FRONTEND:-dummy-key}
+      - GOV_PAY_AUTH_KEY_PROBATE_FRONTEND=${GOV_PAY_AUTH_KEY_PROBATE_FRONTEND:-dummy-key}
       - GOV_PAY_OPERATIONAL_SERVICES=ccd_gw
       - GOV_PAY_URL=https://publicapi.payments.service.gov.uk/v1/payments
       - payments.report.file.location=.

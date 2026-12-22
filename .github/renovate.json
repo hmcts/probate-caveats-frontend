@@ -5,8 +5,184 @@
     "local>hmcts/.github//renovate/automerge-all"
   ],
   "automergeSchedule": ["after 8am and before 2pm every weekday"],
-  "schedule": ["after 8am and before 2pm every weekday"],
+  "timezone": "Europe/London",
+  "schedule": ["* 8-13 * * 1-5"],
   "ignoreDeps": [
     "applicationinsights"
+  ],
+  "packageRules": [
+    {
+      "description": "Group remaining non-major npm dependency updates",
+      "matchManagers": ["npm"],
+      "matchDatasources": ["npm"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "Other npm dependencies"
+    },
+    {
+      "description": "Group HMCTS libraries",
+      "matchManagers": ["npm"],
+      "matchPackageNames": [
+        "@hmcts/nodejs-*",
+        "@hmcts/properties-volume"
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "HMCTS libraries"
+    },
+    {
+      "description": "Group Express and middleware",
+      "matchManagers": ["npm"],
+      "matchPackageNames": [
+        "express",
+        "express-*",
+        "body-parser",
+        "cookie-parser",
+        "cookie",
+        "connect-timeout",
+        "serve-favicon",
+        "proxy-addr",
+        "path-to-regexp",
+        "qs"
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "Express and middleware"
+    },
+    {
+      "description": "Group Redis and session dependencies",
+      "matchManagers": ["npm"],
+      "matchPackageNames": [
+        "ioredis",
+        "redis",
+        "connect-redis",
+        "express-session"
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "Redis and session management"
+    },
+    {
+      "description": "Group GOV.UK Frontend and templating",
+      "matchManagers": ["npm"],
+      "matchPackageNames": [
+        "govuk-frontend",
+        "nunjucks",
+        "sass",
+        "jquery"
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "GOV.UK Frontend and templating"
+    },
+    {
+      "description": "Group validation dependencies",
+      "matchManagers": ["npm"],
+      "matchPackageNames": [
+        "ajv",
+        "ajv-keywords",
+        "validator",
+        "email-validator",
+        "libphonenumber-js"
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "Validation dependencies"
+    },
+    {
+      "description": "Group ESLint and code quality dependencies",
+      "matchManagers": ["npm"],
+      "matchPackageNames": [
+        "eslint",
+        "eslint-*",
+        "@eslint/**",
+        "@stylistic/**",
+        "@typescript-eslint/**",
+        "typescript-eslint",
+        "globals",
+        "sonar-scanner",
+        "sonarqube-scanner"
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "ESLint and code quality"
+    },
+    {
+      "description": "Group unit and component test dependencies",
+      "matchManagers": ["npm"],
+      "matchPackageNames": [
+        "mocha",
+        "chai",
+        "chai-*",
+        "sinon",
+        "sinon-chai",
+        "nock",
+        "supertest",
+        "proxyquire",
+        "rewire"
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "Unit and component testing"
+    },
+    {
+      "description": "Group test reporting and coverage dependencies",
+      "matchManagers": ["npm"],
+      "matchPackageNames": [
+        "mochawesome*",
+        "mocha-*",
+        "nyc"
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "Test reporting and coverage"
+    },
+    {
+      "description": "Group Playwright dependencies",
+      "matchManagers": ["npm"],
+      "matchPackageNames": [
+        "@playwright/**",
+        "playwright",
+        "playwright-core",
+        "@hmcts/playwright-common"
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "Playwright dependencies"
+    },
+    {
+      "description": "Group CodeceptJS and WebDriver dependencies",
+      "matchManagers": ["npm"],
+      "matchPackageNames": [
+        "codeceptjs",
+        "webdriverio",
+        "@wdio/**",
+        "selenium-standalone"
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "CodeceptJS and WebDriver"
+    },
+    {
+      "description": "Group accessibility testing dependencies",
+      "matchManagers": ["npm"],
+      "matchPackageNames": [
+        "pa11y",
+        "@axe-core/**",
+        "axe-core",
+        "puppeteer",
+        "puppeteer-core",
+        "@puppeteer/**"
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "Accessibility testing"
+    },
+    {
+      "description": "Group Pact dependencies",
+      "matchManagers": ["npm"],
+      "matchPackageNames": [
+        "@pact-foundation/**"
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "Pact contract testing"
+    },
+    {
+      "description": "Group Azure dependencies",
+      "matchManagers": ["npm"],
+      "matchPackageNames": [
+        "@azure/**"
+      ],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "Azure dependencies"
+    }
   ]
 }
