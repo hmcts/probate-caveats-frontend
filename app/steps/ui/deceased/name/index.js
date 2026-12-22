@@ -1,9 +1,8 @@
 'use strict';
 
 const ValidationStep = require('app/core/steps/ValidationStep');
-const validator = require('validator');
+const ContainsUrl = require('app/utils/ContainsUrl');
 const FieldError = require('app/components/error');
-const config = require('config');
 class DeceasedName extends ValidationStep {
 
     static getUrl() {
@@ -11,7 +10,7 @@ class DeceasedName extends ValidationStep {
     }
     handlePost(ctx, errors, formdata, session) {
         ['firstName', 'lastName'].forEach((field) => {
-            if (ctx[field] && validator.isURL(ctx[field], config.validUrl.options)) {
+            if (ctx[field] && ContainsUrl(ctx[field])) {
                 errors.push(FieldError(
                     field,
                     'invalid',
